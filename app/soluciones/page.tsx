@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
 import { ArrowUpRight, Building2, CarFront, BriefcaseBusiness, Globe2, Landmark } from "lucide-react";
@@ -27,7 +28,7 @@ export default function SolucionesPage() {
         <section className="relative overflow-hidden bg-[#071321] pb-20 pt-40 text-white lg:pb-28">
           <div aria-hidden className="absolute -right-24 -top-40 h-[34rem] w-[34rem] rounded-full border border-white/[0.07]" />
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <span className="text-[11px] font-semibold uppercase tracking-[.25em] text-amber-200">Especialistas Financieros</span>
+            <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/[.06] px-4 py-2.5"><span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white p-1"><Image src="/icon.png" alt="" width={32} height={32} className="h-full w-full object-contain" /></span><span className="text-[10px] font-semibold uppercase tracking-[.22em] text-white">Especialistas Financieros</span></div>
             <h1 className="mt-5 max-w-3xl text-4xl font-medium leading-tight tracking-tight sm:text-6xl">Estrategia financiera para cada etapa.</h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300">Conoce nuestras líneas de asesoría y encuentra el acompañamiento que necesitas para avanzar con claridad.</p>
           </div>
