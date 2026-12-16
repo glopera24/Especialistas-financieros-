@@ -22,7 +22,7 @@ export default function TratamientoDatosPage() {
         <p><strong>Razón social:</strong> Advisor Financial S.A.S.<br />
         <strong>NIT informado:</strong> 901.570.824-5.<br />
         <strong>Domicilio:</strong> Bogotá D. C., Colombia.<br />
-        <strong>Dirección física de notificaciones:</strong> pendiente de completar antes de publicación.<br />
+        <strong>Dirección física de notificaciones:</strong> Carrera 49A # 94-32, Bogotá D. C., Colombia.<br />
         <strong>Correo para protección de datos:</strong> legal@especialistasfinancieros.com.<br />
         <strong>Teléfono:</strong> +57 318 326 9385.</p>
 
