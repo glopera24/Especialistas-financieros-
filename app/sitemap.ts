@@ -1,4 +1,3 @@
-
 import type { MetadataRoute } from "next";
 import { soluciones } from "@/lib/site-config";
 
@@ -40,6 +39,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/campanas/2027-sobre-ruedas`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${base}/campanas/tu-vivienda-si-es-posible`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
