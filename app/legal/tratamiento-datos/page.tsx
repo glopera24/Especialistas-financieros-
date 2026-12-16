@@ -20,7 +20,7 @@ export default function TratamientoDatosPage() {
       <div className="prose prose-slate mt-8 max-w-none">
         <h2>1. Responsable del tratamiento</h2>
         <p><strong>Razón social:</strong> Advisor Financial S.A.S.<br />
-        <strong>NIT informado:</strong> 901.570.824 (dígito de verificación pendiente de confirmar).<br />
+        <strong>NIT informado:</strong> 901.570.824-5.<br />
         <strong>Domicilio:</strong> Bogotá D. C., Colombia.<br />
         <strong>Dirección física de notificaciones:</strong> pendiente de completar antes de publicación.<br />
         <strong>Correo para protección de datos:</strong> legal@especialistasfinancieros.com.<br />
