@@ -26,7 +26,7 @@ export default function ChatInterface() {
     error,
     sendMessage,
     clearMessages,
-    messagesEndRef,
+    messagesEndRef,\n    messagesContainerRef,
   } = useChat();
 
   const textareaRef = useRef<HTMLTextAreaElement>(null);
@@ -88,7 +88,7 @@ export default function ChatInterface() {
       </div>
 
       {/* ── Messages ───────────────────────────────────────── */}
-      <div className="flex-1 overflow-y-auto scrollbar-thin p-5 space-y-4 min-h-0">
+      <div ref={messagesContainerRef} className="flex-1 overflow-y-auto scrollbar-thin p-5 space-y-4 min-h-0">
         <AnimatePresence initial={false}>
           {messages.map((msg, i) => (
             <motion.div
