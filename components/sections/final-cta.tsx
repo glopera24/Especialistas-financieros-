@@ -7,10 +7,10 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function FinalCta() {
   return (
-    <section className="py-20 lg:py-28 bg-[#070D12] relative overflow-hidden">
+    <section className="py-20 lg:py-28 bg-[#071321] relative overflow-hidden">
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(60%_50%_at_50%_100%,rgba(5,150,105,0.2),transparent)]"
+        className="absolute inset-0 bg-[radial-gradient(60%_50%_at_50%_100%,rgba(231,216,184,0.16),transparent)]"
       />
       <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <motion.div
