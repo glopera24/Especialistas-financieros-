@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -11,7 +11,8 @@ import { simular, formatCOP } from "@/lib/finance";
 import { siteConfig } from "@/lib/site-config";
 
 type FormValues = {
-  tipo: "hipotecario" | "vehicular";
+  tipo: "hipotecario" | "leasing" | "vehicular";
+  tipoIngreso: "empleado" | "independiente";
   valorTotal: number;
   cuotaInicialPct: number;
   tasaEA: number;
@@ -24,12 +25,24 @@ export function SimuladorForm() {
     register,
     handleSubmit,
     watch,
+    setValue,
     formState: { errors },
   } = useForm<FormValues>({
-    defaultValues: { tipo: "hipotecario", cuotaInicialPct: 30, plazoMeses: 180 },
+    defaultValues: { tipo: "hipotecario", tipoIngreso: "empleado", cuotaInicialPct: 30, plazoMeses: 240 },
   });
 
   const tipo = watch("tipo");
+  const tipoIngreso = watch("tipoIngreso");
+  const valorTotal = Number(watch("valorTotal") || 0);
+  const esVivienda = tipo === "hipotecario" || tipo === "leasing";
+  const esVis = tipo === "hipotecario" && valorTotal > 0 && valorTotal < 265000000;
+  const porcentajeSugerido = tipo === "leasing" ? 20 : tipo === "hipotecario" ? (esVis ? 20 : 30) : 30;
+  const plazoMaximo = tipo === "vehicular" ? 72 : tipoIngreso === "independiente" ? 240 : 360;
+
+  useEffect(() => {
+    const actual = Number(watch("plazoMeses") || 1);
+    if (actual > plazoMaximo) setValue("plazoMeses", plazoMaximo, { shouldValidate: true });
+  }, [plazoMaximo, setValue, watch]);
 
   const onSubmit = (values: FormValues) => {
     setResultado(
@@ -53,13 +66,24 @@ export function SimuladorForm() {
           <Label htmlFor="tipo">Tipo de crédito</Label>
           <Select id="tipo" {...register("tipo")}>
             <option value="hipotecario">Hipotecario</option>
+            <option value="leasing">Leasing habitacional</option>
             <option value="vehicular">Vehicular</option>
           </Select>
         </div>
 
+        {esVivienda && (
+          <div>
+            <Label htmlFor="tipoIngreso">Tipo de ingreso</Label>
+            <Select id="tipoIngreso" {...register("tipoIngreso")}>
+              <option value="empleado">Empleado</option>
+              <option value="independiente">Independiente</option>
+            </Select>
+          </div>
+        )}
+
         <div>
           <Label htmlFor="valorTotal">
-            {tipo === "hipotecario" ? "Valor del inmueble (COP)" : "Valor del vehículo (COP)"} *
+            {esVivienda ? "Valor del inmueble (COP)" : "Valor del vehículo (COP)"} *
           </Label>
           <Input
             id="valorTotal"
@@ -69,8 +93,20 @@ export function SimuladorForm() {
             {...register("valorTotal", { required: true, min: 1 })}
             placeholder="300000000"
           />
-          {errors.valorTotal && (
-            <p className="mt-1 text-xs text-red-600">Ingresa un valor válido.</p>
+          {errors.valorTotal && <p className="mt-1 text-xs text-red-600">Ingresa un valor válido.</p>}
+          {esVivienda && valorTotal > 0 && (
+            <div className="mt-3 rounded-xl border border-[#D8C8A6] bg-[#F7F3EA] p-4">
+              <p className="text-xs font-semibold uppercase tracking-wide text-[#80683F]">Cuota inicial sugerida</p>
+              <div className="mt-2 flex flex-wrap items-baseline justify-between gap-2">
+                <span className="text-2xl font-semibold text-[#13263A]">{formatCOP(valorTotal * porcentajeSugerido / 100)}</span>
+                <span className="text-sm font-semibold text-[#80683F]">{porcentajeSugerido}% del inmueble</span>
+              </div>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                {tipo === "leasing" ? "Referencia de cuota inicial del 20% para leasing habitacional." :
+                  esVis ? "Por estar por debajo de $265 millones, se muestra una referencia de financiación de hasta el 80% (cuota inicial del 20%), sujeta a clasificación VIS y políticas de la entidad." :
+                  "Referencia de cuota inicial del 30% para crédito hipotecario."}
+              </p>
+            </div>
           )}
         </div>
 
@@ -92,10 +128,12 @@ export function SimuladorForm() {
               id="plazoMeses"
               type="number"
               min={1}
-              max={30}
+              max={plazoMaximo}
               step="1"
-              {...register("plazoMeses", { required: true, min: 1, max: 360, valueAsNumber: true })}
+              {...register("plazoMeses", { required: true, min: 1, max: plazoMaximo, valueAsNumber: true })}
             />
+            <p className="mt-1 text-xs text-slate-500">Máximo: {plazoMaximo} meses</p>
+            {errors.plazoMeses && <p className="mt-1 text-xs text-red-600">El plazo máximo es {plazoMaximo} meses.</p>}
           </div>
         </div>
 
