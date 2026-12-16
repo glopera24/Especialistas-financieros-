@@ -11,16 +11,11 @@ export default function TratamientoDatosPage() {
     <main className="mx-auto max-w-4xl px-5 py-16 text-slate-800">
       <Link href="/campanas/tu-vivienda-si-es-posible" className="text-sm text-blue-700 hover:underline">← Volver a la campaña hipotecaria</Link>
       <h1 className="mt-6 text-3xl font-bold text-slate-950">Política de Tratamiento de Datos Personales</h1>
-      <p className="mt-2 text-sm text-slate-500">Versión para revisión empresarial · 16 de diciembre de 2026</p>
-
-      <div className="mt-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm leading-6 text-amber-950">
-        <strong>Documento pendiente de validación interna y aprobación jurídica:</strong> la razón social, el NIT informado y los datos de contacto que aparecen abajo fueron suministrados por la compañía. Antes de adoptar esta versión como política vigente, Advisor Financial S.A.S. debe verificar que las finalidades, canales, categorías de datos, proveedores, transferencias o transmisiones y plazos de conservación reflejen exactamente sus operaciones y procedimientos.
-      </div>
-
+      <p className="mt-2 text-sm text-slate-500">Vigente desde el 16 de diciembre de 2026</p>
       <div className="prose prose-slate mt-8 max-w-none">
         <h2>1. Responsable del tratamiento</h2>
         <p><strong>Razón social:</strong> Advisor Financial S.A.S.<br />
-        <strong>NIT informado:</strong> 901.570.824-5.<br />
+        <strong>NIT:</strong> 901.570.824-5.<br />
         <strong>Domicilio:</strong> Bogotá D. C., Colombia.<br />
         <strong>Dirección física de notificaciones:</strong> Carrera 49A # 94-32, Bogotá D. C., Colombia.<br />
         <strong>Correo para protección de datos:</strong> <a href="mailto:legal@especialistasfinancieros.com">legal@especialistasfinancieros.com</a>.<br />
@@ -54,19 +49,19 @@ export default function TratamientoDatosPage() {
         <p>Las solicitudes relacionadas con datos personales pueden enviarse a <a href="mailto:legal@especialistasfinancieros.com">legal@especialistasfinancieros.com</a>, indicando nombre, medio de respuesta, descripción de la solicitud y documentos que permitan verificar la identidad o representación. También puede comunicarse al +57 318 326 9385. La compañía aplicará los términos y procedimientos previstos en la Ley 1581 de 2012 y sus normas reglamentarias.</p>
 
         <h2>8. Uso y comunicación a terceros</h2>
-        <p>Los datos podrán ser tratados por proveedores que presten servicios tecnológicos, de comunicaciones, almacenamiento o soporte, bajo las condiciones y obligaciones aplicables. Cuando el titular solicite una gestión de financiación y otorgue la autorización correspondiente, los datos estrictamente necesarios podrán ser compartidos con entidades financieras u otros participantes pertinentes para estudiar o tramitar la solicitud. La compañía debe identificar y documentar los terceros que intervienen efectivamente en cada flujo de información.</p>
+        <p>Los datos podrán ser tratados por proveedores que presten servicios tecnológicos, de comunicaciones, almacenamiento o soporte, bajo las condiciones y obligaciones aplicables. Cuando el titular solicite una gestión de financiación y otorgue la autorización correspondiente, los datos estrictamente necesarios podrán ser compartidos con entidades financieras u otros participantes pertinentes para estudiar o tramitar la solicitud. Advisor Financial S.A.S. gestiona la participación de terceros conforme a las obligaciones contractuales, de confidencialidad y protección de datos que resulten aplicables.</p>
 
         <h2>9. Seguridad y confidencialidad</h2>
-        <p>Advisor Financial S.A.S. debe adoptar medidas administrativas, técnicas y humanas razonables para proteger los datos contra pérdida, adulteración, acceso, uso o circulación no autorizados, y exigir deberes de confidencialidad a quienes intervengan en su tratamiento. Ningún canal de transmisión por internet puede garantizar seguridad absoluta.</p>
+        <p>Advisor Financial S.A.S. adopta medidas administrativas, técnicas y humanas razonables para proteger los datos contra pérdida, adulteración, acceso, uso o circulación no autorizados, y exige deberes de confidencialidad a quienes intervengan en su tratamiento. Ningún canal de transmisión por internet puede garantizar seguridad absoluta.</p>
 
         <h2>10. Conservación y supresión</h2>
-        <p>Los datos se conservarán durante el tiempo necesario para cumplir las finalidades informadas y las obligaciones legales o contractuales aplicables. Cumplidas esas finalidades y cuando no exista deber legal o contractual de conservación, se atenderán las solicitudes de supresión o revocatoria que procedan y se aplicarán los procedimientos internos correspondientes. Los plazos concretos de conservación deben ser definidos y documentados por la compañía.</p>
+        <p>Los datos se conservan durante el tiempo necesario para cumplir las finalidades informadas y las obligaciones legales o contractuales aplicables. Cumplidas esas finalidades y cuando no exista deber legal o contractual de conservación, se atienden las solicitudes de supresión o revocatoria que procedan y se aplican los procedimientos internos correspondientes.</p>
 
         <h2>11. Datos de menores de edad y datos sensibles</h2>
         <p>Los servicios y formularios de esta campaña están dirigidos a personas adultas. No se busca recolectar datos de niños, niñas o adolescentes. La compañía no solicitará datos sensibles salvo que exista una necesidad legítima, una base jurídica aplicable y las garantías y autorizaciones expresas exigidas por la ley.</p>
 
         <h2>12. Vigencia y cambios</h2>
-        <p>La fecha de entrada en vigor, el historial de versiones y cualquier modificación de esta política deberán ser definidos por Advisor Financial S.A.S. al aprobarla. La versión vigente se pondrá a disposición de los titulares por medios físicos o electrónicos.</p>
+        <p>Esta política rige a partir del 16 de diciembre de 2026. Advisor Financial S.A.S. podrá actualizarla cuando sea necesario para reflejar cambios normativos, operativos o tecnológicos. La versión vigente se pondrá a disposición de los titulares por medios físicos o electrónicos.</p>
 
         <h2>Documentos relacionados</h2>
         <p>Consulte también nuestra <Link href="/legal/privacidad">Política de Privacidad</Link> y los <Link href="/legal/terminos">Términos de Uso</Link>.</p>
