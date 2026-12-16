@@ -11,14 +11,11 @@ export default function PrivacidadPage() {
     <main className="mx-auto max-w-4xl px-5 py-16 text-slate-800">
       <Link href="/" className="text-sm text-blue-700 hover:underline">← Volver al inicio</Link>
       <h1 className="mt-6 text-3xl font-bold text-slate-950">Política de Privacidad</h1>
-      <p className="mt-2 text-sm text-slate-500">Versión para revisión empresarial · 16 de diciembre de 2026</p>
-      <div className="mt-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm leading-6 text-amber-950">
-        <strong>Documento pendiente de validación interna y jurídica.</strong> Este texto describe el funcionamiento conocido del sitio y debe contrastarse con las herramientas efectivamente instaladas, los proveedores tecnológicos, los registros del servidor y los procedimientos internos de Advisor Financial S.A.S. antes de adoptarse como versión definitiva.
-      </div>
+      <p className="mt-2 text-sm text-slate-500">Vigente desde el 16 de diciembre de 2026</p>
       <div className="prose prose-slate mt-8 max-w-none">
         <h2>1. Responsable y contacto</h2>
         <p><strong>Razón social:</strong> Advisor Financial S.A.S.<br />
-        <strong>NIT:</strong> 901.570.824-5 (dato suministrado por la compañía).<br />
+        <strong>NIT:</strong> 901.570.824-5.<br />
         <strong>Domicilio:</strong> Bogotá D. C., Colombia.<br />
         <strong>Dirección:</strong> Carrera 49A # 94-32, Bogotá D. C., Colombia.<br />
         <strong>Correo:</strong> <a href="mailto:legal@especialistasfinancieros.com">legal@especialistasfinancieros.com</a>.<br />
@@ -29,7 +26,7 @@ export default function PrivacidadPage() {
 
         <h2>3. Información que puede intervenir</h2>
         <p>Según la función que utilice el visitante, puede suministrar datos de identificación y contacto, ciudad, preferencias o necesidades generales de financiación y la información que incluya voluntariamente en sus comunicaciones. En la campaña hipotecaria, el formulario prepara un mensaje con los datos diligenciados y redirige al usuario a WhatsApp; el usuario decide si envía ese mensaje. No debe incluir claves, contraseñas, números completos de tarjetas ni datos sensibles innecesarios.</p>
-        <p>Al navegar, el proveedor de alojamiento y los servicios técnicos utilizados para operar el sitio podrían procesar datos técnicos habituales, como dirección IP, fecha y hora de acceso, navegador, dispositivo, páginas solicitadas y registros de seguridad. La compañía debe verificar qué registros, cookies, etiquetas o herramientas de medición están realmente activas y actualizar esta política si corresponde.</p>
+        <p>Al navegar, los proveedores de alojamiento y los servicios técnicos utilizados para operar el sitio pueden procesar datos técnicos habituales, como dirección IP, fecha y hora de acceso, navegador, dispositivo, páginas solicitadas y registros de seguridad, para prestar sus servicios, mantener la disponibilidad y proteger el sitio.</p>
 
         <h2>4. Finalidades</h2>
         <ul>
@@ -43,13 +40,13 @@ export default function PrivacidadPage() {
 
         <h2>5. WhatsApp y servicios de terceros</h2>
         <p>Al seleccionar enlaces o botones de WhatsApp, el visitante sale del entorno del sitio y utiliza un servicio operado por un tercero, sujeto a sus propios términos y políticas. La compañía no controla las prácticas de privacidad, disponibilidad o seguridad de plataformas externas. Antes de enviar información, el usuario debe revisar las condiciones del proveedor correspondiente.</p>
-        <p>El sitio también depende de proveedores de infraestructura, alojamiento, seguridad y otros servicios tecnológicos que pueden tratar información para prestar sus servicios. La compañía debe mantener identificados dichos proveedores, sus ubicaciones y las condiciones contractuales aplicables.</p>
+        <p>El sitio también depende de proveedores de infraestructura, alojamiento, seguridad y otros servicios tecnológicos que pueden tratar información para prestar sus servicios. Advisor Financial S.A.S. exige que el tratamiento por parte de proveedores se realice bajo las condiciones contractuales y obligaciones de confidencialidad y seguridad aplicables.</p>
 
         <h2>6. Cookies y tecnologías similares</h2>
-        <p>El navegador puede almacenar cookies o tecnologías similares por razones técnicas, de seguridad, preferencias o medición, dependiendo de las herramientas habilitadas en cada momento. La configuración del navegador permite revisar, bloquear o eliminar cookies; hacerlo puede afectar algunas funciones. Esta sección debe ajustarse al inventario real de cookies y herramientas de analítica o publicidad que utilice el sitio.</p>
+        <p>El sitio puede utilizar cookies o tecnologías similares por razones técnicas, de seguridad, preferencias o medición, según las funciones habilitadas. El visitante puede revisar, bloquear o eliminar cookies desde la configuración de su navegador; hacerlo puede afectar algunas funciones del sitio.</p>
 
         <h2>7. Seguridad y conservación</h2>
-        <p>La compañía debe aplicar medidas razonables para proteger la información y limitar el acceso a quienes la necesiten para sus funciones. La información se conservará durante el tiempo necesario para las finalidades informadas y los deberes legales o contractuales aplicables. Los periodos concretos y procedimientos de eliminación deben estar definidos internamente.</p>
+        <p>Advisor Financial S.A.S. aplica medidas razonables para proteger la información y limitar el acceso a quienes la necesiten para sus funciones. La información se conserva durante el tiempo necesario para las finalidades informadas y los deberes legales o contractuales aplicables. Cuando deja de ser necesaria y no existe un deber de conservación, se aplican los procedimientos de supresión o anonimización que correspondan.</p>
 
         <h2>8. Derechos y solicitudes</h2>
         <p>Las solicitudes relacionadas con datos personales, incluyendo conocer, actualizar, rectificar o solicitar supresión cuando proceda, se atienden conforme a la ley y a la <Link href="/legal/tratamiento-datos">Política de Tratamiento de Datos Personales</Link>. Canal: <a href="mailto:legal@especialistasfinancieros.com">legal@especialistasfinancieros.com</a>.</p>
