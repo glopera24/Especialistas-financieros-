@@ -39,7 +39,7 @@ export const ChatMessageBubble = memo(function ChatMessageBubble({
         className={cn(
           "w-7 h-7 rounded-lg flex items-center justify-center shrink-0 mt-0.5",
           isUser
-            ? "bg-brand-DEFAULT/15 text-brand-DEFAULT"
+            ? "bg-[#E7D8B8] text-[#13263A]"
             : "bg-slate-100 text-slate-600"
         )}
       >
@@ -55,7 +55,7 @@ export const ChatMessageBubble = memo(function ChatMessageBubble({
         className={cn(
           "max-w-[82%] rounded-2xl px-4 py-3",
           isUser
-            ? "bg-brand-DEFAULT text-white rounded-tr-sm"
+            ? "bg-[#13263A] text-white rounded-tr-sm shadow-sm"
             : "bg-[#F4F7FC] border border-slate-100 text-slate-800 rounded-tl-sm"
         )}
       >

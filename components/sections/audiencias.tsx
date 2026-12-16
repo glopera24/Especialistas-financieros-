@@ -11,16 +11,16 @@ const pasos = [
 
 export default function Publico() {
   return (
-    <section className="py-20 lg:py-28 bg-slate-50">
+    <section className="py-20 lg:py-28 bg-[#102338]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mx-auto text-center mb-14">
-          <span className="text-xs font-semibold tracking-widest uppercase text-brand-DEFAULT">
+          <span className="text-xs font-semibold tracking-widest uppercase text-amber-200">
             ¿A quiénes asesoramos?
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-slate-900">
+          <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">
             Soluciones para cada perfil
           </h2>
-          <p className="mt-4 text-slate-500">
+          <p className="mt-4 text-slate-300">
             Brindamos asesoría personalizada a personas naturales y empresas que cuenten con
             capacidad de pago, historial crediticio adecuado y deseen optimizar sus condiciones
             financieras o acceder a nuevas oportunidades de inversión.
@@ -35,22 +35,22 @@ export default function Publico() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.4, delay: i * 0.06 }}
-              className="rounded-2xl bg-white border border-slate-200 p-6"
+              className="rounded-2xl bg-[#142A3D] border border-white/10 p-6"
             >
-              <h3 className="font-semibold text-slate-900">{a.title}</h3>
-              <p className="mt-1.5 text-sm text-slate-500 leading-relaxed">{a.description}</p>
+              <h3 className="font-semibold text-white">{a.title}</h3>
+              <p className="mt-1.5 text-sm text-slate-300 leading-relaxed">{a.description}</p>
             </motion.div>
           ))}
         </div>
 
-        <div className="rounded-2xl bg-white border border-slate-200 p-8 sm:p-10">
+        <div className="rounded-2xl bg-[#19344c] border border-white/10 p-8 sm:p-10">
           <ol className="grid sm:grid-cols-3 gap-8">
             {pasos.map((paso, i) => (
               <li key={paso} className="flex flex-col items-start gap-3">
                 <span className="w-8 h-8 rounded-full bg-brand-DEFAULT text-white font-bold text-sm flex items-center justify-center">
                   {i + 1}
                 </span>
-                <p className="text-sm text-slate-600 leading-relaxed">{paso}</p>
+                <p className="text-sm text-slate-200 leading-relaxed">{paso}</p>
               </li>
             ))}
           </ol>

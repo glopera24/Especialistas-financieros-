@@ -20,6 +20,7 @@ interface UseChatReturn {
   sendMessage: (content?: string) => Promise<void>;
   clearMessages: () => void;
   messagesEndRef: React.RefObject<HTMLDivElement | null>;
+  messagesContainerRef: React.RefObject<HTMLDivElement | null>;
 }
 
 const INITIAL_MESSAGE: ChatMessage = {
@@ -44,10 +45,12 @@ export function useChat({
   const [error, setError] = useState<string | null>(null);
   const [sessionId] = useState(() => initialSessionId || generateSessionId());
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const messagesContainerRef = useRef<HTMLDivElement>(null);
   const abortControllerRef = useRef<AbortController | null>(null);
 
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+    const container = messagesContainerRef.current;
+    if (container) container.scrollTo({ top: container.scrollHeight, behavior: "smooth" });
   }, [messages, isLoading]);
 
   const sendMessage = useCallback(
@@ -169,5 +172,6 @@ export function useChat({
     sendMessage,
     clearMessages,
     messagesEndRef,
+    messagesContainerRef,
   };
 }
