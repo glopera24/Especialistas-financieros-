@@ -26,7 +26,8 @@ export default function ChatInterface() {
     error,
     sendMessage,
     clearMessages,
-    messagesEndRef,\n    messagesContainerRef,
+    messagesEndRef,
+    messagesContainerRef,
   } = useChat();
 
   const textareaRef = useRef<HTMLTextAreaElement>(null);
