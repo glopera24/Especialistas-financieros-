@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X, MessageCircle, ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 
@@ -24,7 +25,7 @@ export default function Navbar() {
     <div className="fixed left-0 right-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4 md:px-8 lg:px-12">
       <header className="mx-auto flex max-w-7xl items-center justify-between rounded-2xl border border-white/70 bg-[#fbfcfd]/95 px-4 py-3 shadow-[0_12px_40px_rgba(2,12,27,.12)] backdrop-blur-2xl sm:px-6">
         <Link href="/" className="group flex shrink-0 items-center gap-3" aria-label="Especialistas Financieros, inicio">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0b1a2b] text-sm font-semibold tracking-tight text-amber-200 shadow-sm">EF</span>
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white p-1 shadow-sm ring-1 ring-[#D8D3C9]"><Image src="/icon.png" alt="" width={40} height={40} priority className="h-full w-full object-contain" /></span>
           <span className="leading-none">
             <span className="block text-[13px] font-bold tracking-[.015em] text-[#0b1a2b] sm:text-sm">ESPECIALISTAS</span>
             <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[.25em] text-slate-500">Financieros</span>
