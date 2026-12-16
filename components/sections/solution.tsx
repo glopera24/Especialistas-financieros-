@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function Metodologia() {
   return (
-    <section id="metodologia" className="py-20 lg:py-28 bg-slate-50">
+    <section id="metodologia" className="py-20 lg:py-28 bg-[#F2EFE8]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mx-auto text-center mb-14">
           <span className="text-xs font-semibold tracking-widest uppercase text-brand-DEFAULT">
