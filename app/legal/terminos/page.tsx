@@ -11,10 +11,7 @@ export default function TerminosPage() {
     <main className="mx-auto max-w-4xl px-5 py-16 text-slate-800">
       <Link href="/" className="text-sm text-blue-700 hover:underline">← Volver al inicio</Link>
       <h1 className="mt-6 text-3xl font-bold text-slate-950">Términos de Uso</h1>
-      <p className="mt-2 text-sm text-slate-500">Versión para revisión empresarial · 16 de diciembre de 2026</p>
-      <div className="mt-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm leading-6 text-amber-950">
-        <strong>Documento pendiente de validación jurídica.</strong> Estas condiciones son una base general para el sitio informativo. Deben revisarse frente a los contratos, servicios, alianzas, canales de atención y procedimientos reales de la compañía. No sustituyen contratos particulares ni pueden limitar derechos irrenunciables de los consumidores.
-      </div>
+      <p className="mt-2 text-sm text-slate-500">Vigentes desde el 16 de diciembre de 2026</p>
       <div className="prose prose-slate mt-8 max-w-none">
         <h2>1. Identificación del titular del sitio</h2>
         <p>Este sitio es operado por <strong>Advisor Financial S.A.S.</strong>, NIT 901.570.824-5, con domicilio en Bogotá D. C., Colombia. Dirección: Carrera 49A # 94-32, Bogotá D. C. Correo: <a href="mailto:legal@especialistasfinancieros.com">legal@especialistasfinancieros.com</a>. Teléfono: +57 318 326 9385.</p>
