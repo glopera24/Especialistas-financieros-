@@ -19,7 +19,7 @@ interface UseChatReturn {
   sessionId: string;
   sendMessage: (content?: string) => Promise<void>;
   clearMessages: () => void;
-  messagesEndRef: React.RefObject<HTMLDivElement | null>;
+  messagesEndRef: React.RefObject<HTMLDivElement | null>;\n  messagesContainerRef: React.RefObject<HTMLDivElement | null>;
 }
 
 const INITIAL_MESSAGE: ChatMessage = {
@@ -43,7 +43,7 @@ export function useChat({
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [sessionId] = useState(() => initialSessionId || generateSessionId());
-  const messagesEndRef = useRef<HTMLDivElement>(null);
+  const messagesEndRef = useRef<HTMLDivElement>(null);\n  const messagesContainerRef = useRef<HTMLDivElement>(null);
   const abortControllerRef = useRef<AbortController | null>(null);
 
   useEffect(() => {
