@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Landmark, MessageCircle, Clock, MapPin } from "lucide-react";
+import Image from "next/image";
+import { MessageCircle, Clock, MapPin } from "lucide-react";
 import { siteConfig, soluciones } from "@/lib/site-config";
 
 export default function Footer() {
