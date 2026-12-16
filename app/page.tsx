@@ -4,7 +4,6 @@ import Hero from "@/components/sections/hero";
 import NecesidadFinanciera from "@/components/sections/problems";
 import ChatSection from "@/components/sections/chat-section";
 import Metodologia from "@/components/sections/solution";
-import VideoPresentacion from "@/components/sections/video-presentacion";
 import SimuladorHome from "@/components/sections/simulador-home";
 import Ventajas from "@/components/sections/benefits";
 import Publico from "@/components/sections/audiencias";
@@ -22,7 +21,6 @@ export default function HomePage() {
         <ChatSection />
         <Metodologia />
         <SimuladorHome />
-        <VideoPresentacion />
         <Ventajas />
         <Publico />
         <FormSection />
