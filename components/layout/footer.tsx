@@ -11,8 +11,8 @@ export default function Footer() {
           {/* Brand column */}
           <div className="sm:col-span-2 lg:col-span-2">
             <Link href="/" className="flex items-center gap-2.5 mb-4 group w-fit">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-DEFAULT to-brand-dark flex items-center justify-center">
-                <Landmark className="h-5 w-5 text-white" />
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white p-1 ring-1 ring-white/15">
+                <Image src="/icon.png" alt="Especialistas Financieros" width={40} height={40} className="h-full w-full object-contain" />
               </div>
               <div>
                 <p className="text-sm font-bold text-white leading-none">Especialistas</p>
