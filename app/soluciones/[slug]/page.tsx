@@ -56,7 +56,7 @@ export default async function SolucionPage({ params }: { params: Params }) {
           <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#071321_0%,transparent_65%)]" />
           <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
-              <div className="mb-7 inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[.24em] text-amber-200"><span className="h-px w-9 bg-amber-200" />Especialistas Financieros</div>
+              <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-white/15 bg-[#071321]/45 px-4 py-2.5 backdrop-blur-sm"><span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white p-1"><Image src="/icon.png" alt="" width={32} height={32} className="h-full w-full object-contain" /></span><span className="text-[10px] font-semibold uppercase tracking-[.22em] text-white">Especialistas Financieros</span></div>
               <p className="text-sm font-semibold uppercase tracking-[.16em] text-amber-100/80">{solucion.hero.titulo}</p>
               <h1 className="mt-4 text-4xl font-medium leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">{solucion.hero.subtitulo}</h1>
               <p className="mt-7 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">{solucion.hero.descripcion}</p>
