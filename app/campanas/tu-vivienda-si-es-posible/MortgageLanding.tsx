@@ -241,7 +241,7 @@ export default function MortgageLanding() {
       </section>
 
       <footer className={styles.footer}>
-        <a className={styles.brand} href="https://especialistasfinancieros.com"><span className={styles.brandMark}>EF</span><span>Especialistas<br />Financieros</span></a>
+        <a className={styles.brand} href="https://especialistasfinancieros.com"><Image src={brandLogo} alt="Especialistas Financieros" className={styles.brandLogo} priority /><span>Especialistas<br />Financieros</span></a>
         <p>Crédito hipotecario · Vivienda nueva y usada · Bogotá y Colombia</p>
         <small>La asesoría y gestión están sujetas a la evaluación del perfil del solicitante y a las políticas, requisitos y aprobación de cada entidad financiera. Especialistas Financieros no garantiza la aprobación de créditos ni condiciones específicas de financiación.</small>
       </footer>
