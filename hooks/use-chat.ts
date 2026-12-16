@@ -47,7 +47,8 @@ export function useChat({
   const abortControllerRef = useRef<AbortController | null>(null);
 
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+    const container = messagesContainerRef.current;
+    if (container) container.scrollTo({ top: container.scrollHeight, behavior: "smooth" });
   }, [messages, isLoading]);
 
   const sendMessage = useCallback(
@@ -169,5 +170,6 @@ export function useChat({
     sendMessage,
     clearMessages,
     messagesEndRef,
+    messagesContainerRef,
   };
 }
