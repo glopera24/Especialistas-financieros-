@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
+import brandLogo from "../../icon.png";
 import type { FormEvent } from "react";
 import styles from "./page.module.css";
 
@@ -104,7 +106,7 @@ export default function MortgageLanding() {
     <main className={styles.page}>
       <header className={styles.header}>
         <a className={styles.brand} href="https://especialistasfinancieros.com" aria-label="Especialistas Financieros, inicio">
-          <span className={styles.brandMark}>EF</span>
+          <Image src={brandLogo} alt="Especialistas Financieros" className={styles.brandLogo} priority />
           <span>Especialistas<br />Financieros</span>
         </a>
         <nav className={styles.nav} aria-label="Navegación principal">
