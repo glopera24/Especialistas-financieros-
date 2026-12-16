@@ -192,7 +192,7 @@ export default function MortgageLanding() {
             </label>
             <label className={styles.consent}>
               <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} required />
-              <span>Autorizo que Especialistas Financieros me contacte para atender esta solicitud y acepto el tratamiento de mis datos conforme a la política de privacidad.</span>
+              <span>Autorizo a Advisor Financial S.A.S. a tratar mis datos para atender esta solicitud y contactarme. He leído la <a href="/legal/tratamiento-datos" target="_blank" rel="noreferrer">Política de Tratamiento de Datos Personales</a>.</span>
             </label>
             <button className={styles.submitButton} type="submit">Solicitar asesoría por WhatsApp <span>→</span></button>
             <p className={styles.formNote}>Tu información se incluirá en el mensaje de WhatsApp que decidas enviar. Este formulario no representa una aprobación de crédito.</p>
