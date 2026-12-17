@@ -47,21 +47,26 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-video-preview": -1, "max-image-preview": "large" },
   },
+  alternates: {
+    canonical: "https://www.especialistasfinancieros.com",
+  },
   openGraph: {
     type: "website",
     locale: "es_CO",
-    url: "https://especialistasfinancieros.com",
+    url: "https://www.especialistasfinancieros.com",
     title: "Especialistas Financieros — Soluciones financieras a tu medida",
     description:
       "Te acompañamos con ética y profesionalismo para conseguir el crédito ideal: hipotecario, vehicular, protección patrimonial e inversión desde el exterior.",
     siteName: "Especialistas Financieros",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Especialistas Financieros — Decisiones financieras con visión de futuro" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Especialistas Financieros",
     description: "Soluciones financieras a tu medida: hipotecario, vehicular, protección patrimonial y exterior.",
+    images: ["/opengraph-image"],
   },
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://especialistasfinancieros.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.especialistasfinancieros.com"),
 };
 
 export const viewport: Viewport = {
@@ -75,7 +80,7 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "FinancialService",
   name: "Especialistas Financieros",
-  url: "https://especialistasfinancieros.com",
+  url: "https://www.especialistasfinancieros.com",
   description:
     "Firma especializada en banca y finanzas con más de 13 años de trayectoria en Colombia.",
   telephone: "+573183269385",
