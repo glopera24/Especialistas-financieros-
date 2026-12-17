@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { MessageCircle, Clock, MapPin } from "lucide-react";
+import { MessageCircle, Clock, MapPin, Instagram, Facebook, Music2 } from "lucide-react";
 import { siteConfig, soluciones } from "@/lib/site-config";
 
 export default function Footer() {
@@ -22,6 +22,20 @@ export default function Footer() {
             <p className="text-sm text-slate-500 leading-relaxed max-w-xs mb-6">
               {siteConfig.description}
             </p>
+            <div className="mb-7">
+              <p className="mb-3 text-[10px] font-semibold uppercase tracking-[.22em] text-slate-400">Síguenos en redes sociales</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <a href="https://www.instagram.com/especialistas__financieros/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Especialistas Financieros" className="inline-flex items-center gap-2 rounded-full border border-slate-700/80 px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-[#C7A46A] hover:bg-white/5 hover:text-white">
+                  <Instagram className="h-4 w-4" /> Instagram
+                </a>
+                <a href="https://www.tiktok.com/@especialistas.fin" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Especialistas Financieros" className="inline-flex items-center gap-2 rounded-full border border-slate-700/80 px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-[#C7A46A] hover:bg-white/5 hover:text-white">
+                  <Music2 className="h-4 w-4" /> TikTok
+                </a>
+                <a href="https://www.facebook.com/share/1GHRFTg2q1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Especialistas Financieros" className="inline-flex items-center gap-2 rounded-full border border-slate-700/80 px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-[#C7A46A] hover:bg-white/5 hover:text-white">
+                  <Facebook className="h-4 w-4" /> Facebook
+                </a>
+              </div>
+            </div>
             <ul className="space-y-2.5 text-sm">
               <li className="flex items-center gap-2">
                 <MessageCircle className="h-4 w-4 text-brand-DEFAULT shrink-0" />
