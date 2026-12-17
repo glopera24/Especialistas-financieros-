@@ -58,13 +58,13 @@ export const metadata: Metadata = {
     description:
       "Te acompañamos con ética y profesionalismo para conseguir el crédito ideal: hipotecario, vehicular, protección patrimonial e inversión desde el exterior.",
     siteName: "Especialistas Financieros",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Especialistas Financieros — Decisiones financieras con visión de futuro" }],
+    images: [{ url: "/og", width: 1200, height: 630, alt: "Especialistas Financieros — Decisiones financieras con visión de futuro" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Especialistas Financieros",
     description: "Soluciones financieras a tu medida: hipotecario, vehicular, protección patrimonial y exterior.",
-    images: ["/opengraph-image"],
+    images: ["/og"],
   },
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.especialistasfinancieros.com"),
 };
