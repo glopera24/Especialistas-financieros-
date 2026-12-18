@@ -24,7 +24,7 @@ export default function SolucionesPage() {
   return (
     <>
       <Navbar />
-      <main className="bg-[#F2EFE8]">
+      <main className="bg-[#F4F6F8]">
         <section className="relative overflow-hidden bg-[#071321] pb-20 pt-40 text-white lg:pb-28">
           <div aria-hidden className="absolute -right-24 -top-40 h-[34rem] w-[34rem] rounded-full border border-white/[0.07]" />
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -38,14 +38,14 @@ export default function SolucionesPage() {
             {soluciones.map((s, i) => {
               const Icon = icons[s.slug as keyof typeof icons] ?? Landmark;
               return (
-                <Link key={s.slug} href={`/soluciones/${s.slug}`} className="group flex min-h-[230px] flex-col border border-[#D9D5CC] bg-[#FAF9F6] p-8 transition duration-300 hover:-translate-y-1 hover:border-[#A88D5D] hover:shadow-[0_18px_50px_rgba(20,30,40,.08)] sm:p-10">
+                <Link key={s.slug} href={`/soluciones/${s.slug}`} className="group flex min-h-[230px] flex-col border border-[#DCE3E8] bg-[#FFFFFF] p-8 transition duration-300 hover:-translate-y-1 hover:border-[#176B78] hover:shadow-[0_18px_50px_rgba(20,30,40,.08)] sm:p-10">
                   <div className="mb-9 flex items-center justify-between">
-                    <Icon className="h-8 w-8 text-[#92784D]" strokeWidth={1.3} />
+                    <Icon className="h-8 w-8 text-[#176B78]" strokeWidth={1.3} />
                     <span className="text-xs tracking-[.2em] text-[#9A958B]">0{i + 1}</span>
                   </div>
                   <h2 className="text-xl font-semibold text-[#13263A]">{s.nombre}</h2>
                   <p className="mt-3 max-w-lg flex-1 text-sm leading-6 text-[#6E747A]">{s.resumen}</p>
-                  <span className="mt-7 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[.15em] text-[#80683F]">Explorar solución <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" /></span>
+                  <span className="mt-7 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[.15em] text-[#176B78]">Explorar solución <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" /></span>
                 </Link>
               );
             })}

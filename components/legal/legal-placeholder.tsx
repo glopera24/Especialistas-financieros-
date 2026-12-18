@@ -9,7 +9,7 @@ export function LegalPlaceholder({ titulo }: { titulo: string }) {
       <Navbar />
       <main className="pt-32 pb-24 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-3xl font-bold text-slate-900 mb-6">{titulo}</h1>
-        <div className="rounded-2xl border border-amber-200 bg-amber-50 p-6 text-sm text-amber-900 leading-relaxed">
+        <div className="rounded-2xl border border-[#9BC5C9] bg-amber-50 p-6 text-sm text-amber-900 leading-relaxed">
           <p className="font-semibold mb-2">Este documento está en preparación.</p>
           <p>
             Como firma que recolecta datos personales de clientes potenciales (nombre, teléfono,

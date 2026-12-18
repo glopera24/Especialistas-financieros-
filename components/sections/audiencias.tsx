@@ -14,7 +14,7 @@ export default function Publico() {
     <section className="py-20 lg:py-28 bg-[#102338]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mx-auto text-center mb-14">
-          <span className="text-xs font-semibold tracking-widest uppercase text-amber-200">
+          <span className="text-xs font-semibold tracking-widest uppercase text-[#9BC5C9]">
             ¿A quiénes asesoramos?
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">

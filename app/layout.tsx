@@ -13,15 +13,6 @@ const inter = localFont({
   weight: "300 600",
 });
 
-const instrumentSerif = localFont({
-  src: [
-    { path: "./fonts/InstrumentSerif-Regular.ttf", weight: "400", style: "normal" },
-    { path: "./fonts/InstrumentSerif-Italic.ttf", weight: "400", style: "italic" },
-  ],
-  variable: "--font-display",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: {
     default: "Especialistas Financieros — Crédito Hipotecario, Vehicular y Protección Patrimonial",
@@ -70,7 +61,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1D4ED8",
+  themeColor: "#102B46",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -92,7 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="es"
-      className={`${inter.variable} ${instrumentSerif.variable}`}
+      className={inter.variable}
       suppressHydrationWarning
     >
       <head>

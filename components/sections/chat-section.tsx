@@ -94,7 +94,7 @@ export default function ChatSection() {
               >
                 <Sparkles
                   className="h-3.5 w-3.5"
-                  style={{ color: "#E7D8B8" }}
+                  style={{ color: "#9BC5C9" }}
                 />
                 IA Conversacional
               </Badge>
@@ -113,8 +113,8 @@ export default function ChatSection() {
             >
               Cuéntanos qué necesitas.{" "}
               <span
-                className="font-display italic"
-                style={{ color: "#E7D8B8" }}
+                className="font-sans font-semibold not-italic"
+                style={{ color: "#9BC5C9" }}
               >
                 Te orientamos al instante.
               </span>
@@ -158,7 +158,7 @@ export default function ChatSection() {
                     >
                       <Icon
                         className="h-5 w-5"
-                        style={{ color: "#E7D8B8" }}
+                        style={{ color: "#9BC5C9" }}
                       />
                     </div>
 
@@ -198,7 +198,7 @@ export default function ChatSection() {
                 >
                   <CheckCircle2
                     className="h-4 w-4 shrink-0"
-                    style={{ color: "#E7D8B8" }}
+                    style={{ color: "#9BC5C9" }}
                   />
                   <span>{item}</span>
                 </div>

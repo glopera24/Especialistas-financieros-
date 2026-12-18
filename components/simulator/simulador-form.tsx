@@ -192,7 +192,7 @@ export function SimuladorForm() {
               </div>
             </dl>
 
-            <div className="rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs text-amber-900 leading-relaxed">
+            <div className="rounded-xl bg-amber-50 border border-[#9BC5C9] p-4 text-xs text-amber-900 leading-relaxed">
               Esta es una <strong>estimación</strong> calculada con sistema de amortización francés y
               la tasa que ingresaste. No constituye una aprobación crediticia ni un compromiso de
               ninguna entidad financiera. Las condiciones reales dependen de tu perfil y de la

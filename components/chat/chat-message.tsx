@@ -39,7 +39,7 @@ export const ChatMessageBubble = memo(function ChatMessageBubble({
         className={cn(
           "w-7 h-7 rounded-lg flex items-center justify-center shrink-0 mt-0.5",
           isUser
-            ? "bg-[#E7D8B8] text-[#13263A]"
+            ? "bg-[#176B78] text-white"
             : "bg-slate-100 text-slate-600"
         )}
       >
