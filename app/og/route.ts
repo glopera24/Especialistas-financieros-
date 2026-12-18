@@ -5,7 +5,7 @@ import logo from "../icon.png";
 export const runtime = "edge";
 
 export async function GET() {
-  const gold = "#C7A46A";
+  const gold = "#176B78";
   const muted = "#D3D9DE";
   const line = "#344453";
 
@@ -21,7 +21,7 @@ export async function GET() {
 
   const headline = h("div", { style: { display: "flex", flexDirection: "column", maxWidth: 950 } },
     h("div", { style: { fontSize: 60, fontWeight: 500, letterSpacing: "-2px", lineHeight: 1.12 } }, "Decisiones financieras"),
-    h("div", { style: { fontSize: 60, fontWeight: 500, letterSpacing: "-2px", lineHeight: 1.12, color: "#D8BD8B" } }, "con visión de futuro."),
+    h("div", { style: { fontSize: 60, fontWeight: 500, letterSpacing: "-2px", lineHeight: 1.12, color: "#9BC5C9" } }, "con visión de futuro."),
     h("div", { style: { width: 76, height: 3, background: gold, marginTop: 30, marginBottom: 22 } }),
     h("div", { style: { fontSize: 24, lineHeight: 1.45, color: muted, maxWidth: 850 } },
       "Acompañamos tus proyectos con soluciones de crédito, inversión y protección patrimonial."
