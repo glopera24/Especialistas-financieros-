@@ -37,7 +37,7 @@ const FAQS = [
 
 export default function FAQ() {
   return (
-    <section id="faq" className="py-20 lg:py-28 bg-[#F2EFE8]">
+    <section id="faq" className="py-20 lg:py-28 bg-[#F4F6F8]">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <span className="text-xs font-semibold tracking-widest uppercase text-brand-DEFAULT">
