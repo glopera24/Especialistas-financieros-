@@ -15,7 +15,7 @@
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
-    --primary: 221 83% 53%;
+    --primary: 190 68% 28%;
     --primary-foreground: 0 0% 100%;
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
@@ -27,7 +27,7 @@
     --destructive-foreground: 210 40% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 221 83% 53%;
+    --ring: 190 68% 28%;
     --radius: 0.75rem;
     /* --font-sans y --font-display ya no se declaran aquí: next/font/local
        (ver app/layout.tsx) las inyecta en <html> con el hash del archivo
@@ -85,7 +85,8 @@
   }
 
   .font-display {
-    font-family: var(--font-display);
+    font-family: var(--font-sans);
+    font-style: normal;
   }
 }
 
@@ -133,7 +134,7 @@
   }
 
   .gradient-text {
-    background: linear-gradient(135deg, #1D4ED8 0%, #38BDF8 100%);
+    background: linear-gradient(135deg, #176B78 0%, #2D8790 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -233,7 +234,7 @@
 
 /* ── Custom Focus Rings ───────────────────────────────────── */
 .focus-brand:focus-visible {
-  outline: 2px solid #1D4ED8;
+  outline: 2px solid #176B78;
   outline-offset: 2px;
 }
 
