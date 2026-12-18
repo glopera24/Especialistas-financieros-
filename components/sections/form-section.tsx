@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function FormSection() {
   return (
-    <section id="contacto" className="py-20 lg:py-28 bg-[#F2EFE8]">
+    <section id="contacto" className="py-20 lg:py-28 bg-[#F4F6F8]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-5 gap-14 items-start">
           <div className="lg:col-span-2 lg:sticky lg:top-28">
