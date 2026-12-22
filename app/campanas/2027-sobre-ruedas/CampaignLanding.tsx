@@ -398,9 +398,10 @@ export default function CampaignLanding() {
               required
             />
             <span>
-              Autorizo que Especialistas Financieros me contacte por WhatsApp
-              o teléfono para atender esta solicitud y acepto el tratamiento
-              de mis datos conforme a su política de privacidad.
+              Autorizo a Advisor Financial JYG S.A.S. (NIT 901.570.824-5),
+              titular de la marca comercial Especialistas Financieros, a
+              contactarme para atender esta solicitud y tratar mis datos
+              conforme a su Política de Tratamiento de Datos Personales.
             </span>
           </label>
 
@@ -469,6 +470,10 @@ export default function CampaignLanding() {
           Acompañamiento durante la gestión.
         </p>
 
+        <small>
+          Especialistas Financieros es una marca comercial de Advisor Financial JYG S.A.S. · NIT 901.570.824-5.
+          WhatsApp de campañas: +57 323 925 8782.
+        </small>
         <small>
           La aprobación del crédito está sujeta al estudio y a las políticas
           de cada entidad financiera. Especialistas Financieros brinda

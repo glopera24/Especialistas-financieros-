@@ -39,8 +39,16 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm">
               <li className="flex items-center gap-2">
                 <MessageCircle className="h-4 w-4 text-brand-DEFAULT shrink-0" />
+                <span className="text-slate-500">Línea corporativa:</span>
                 <a href={siteConfig.whatsapp.link} target="_blank" rel="noopener noreferrer" className="hover:text-slate-200 transition-colors">
                   {siteConfig.whatsapp.display}
+                </a>
+              </li>
+              <li className="flex items-center gap-2">
+                <MessageCircle className="h-4 w-4 text-brand-DEFAULT shrink-0" />
+                <span className="text-slate-500">WhatsApp campañas:</span>
+                <a href="https://wa.me/573239258782" target="_blank" rel="noopener noreferrer" className="hover:text-slate-200 transition-colors">
+                  +57 323 925 8782
                 </a>
               </li>
               <li className="flex items-center gap-2">
@@ -92,9 +100,14 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 pt-6 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-slate-600">
-            © {new Date().getFullYear()} Especialistas Financieros. Todos los derechos reservados.
-          </p>
+          <div className="space-y-2 text-center sm:text-left">
+            <p className="text-xs text-slate-500">
+              <span className="font-semibold text-slate-300">Especialistas Financieros</span> es una marca comercial de <span className="font-semibold text-slate-300">Advisor Financial JYG S.A.S.</span> · NIT 901.570.824-5.
+            </p>
+            <p className="text-xs text-slate-600">
+              © {new Date().getFullYear()} Advisor Financial JYG S.A.S. Todos los derechos reservados.
+            </p>
+          </div>
         </div>
       </div>
     </footer>
