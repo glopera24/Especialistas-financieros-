@@ -243,6 +243,7 @@ export default function MortgageLanding() {
       <footer className={styles.footer}>
         <a className={styles.brand} href="https://especialistasfinancieros.com"><Image src={brandLogo} alt="Especialistas Financieros" className={styles.brandLogo} priority /><span>Especialistas<br />Financieros</span></a>
         <p>Crédito hipotecario · Vivienda nueva y usada · Bogotá y Colombia</p>
+        <small>Especialistas Financieros es una marca comercial de Advisor Financial JYG S.A.S. · NIT 901.570.824-5. WhatsApp de campañas: +57 323 925 8782.</small>
         <small>La asesoría y gestión están sujetas a la evaluación del perfil del solicitante y a las políticas, requisitos y aprobación de cada entidad financiera. Especialistas Financieros no garantiza la aprobación de créditos ni condiciones específicas de financiación.</small>
       </footer>
       <a className={styles.floatingWhatsApp} href={whatsappLink} target="_blank" rel="noreferrer" aria-label="Contactar por WhatsApp">WhatsApp <span>↗</span></a>
